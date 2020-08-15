@@ -30,11 +30,13 @@ Pending
 
 ### Prerequisites
 
-Pending
+The prerequisite for this class is [CS 245 Data Structures and Algorithms](https://catalog.usfca.edu/preview_course_nopop.php?catoid=22&coid=186459) with a letter grade of C or higher. It may not be taken at the same time as this class.
+
+There is a lab corequisite of [CS 212L](https://catalog.usfca.edu/preview_course_nopop.php?catoid=22&coid=189646) that must be taken at the same time as this class.
 
 ### Required Materials
 
-Pending
+This course utilizes resources and software that are freely available for enrolled students. There are no required books.
 
 ### Important Dates
 
