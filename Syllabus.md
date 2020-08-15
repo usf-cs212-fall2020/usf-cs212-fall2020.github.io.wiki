@@ -10,17 +10,17 @@ Pending
 
 ## Course Details
 
-Pending
+This section covers basic information about the course, instructor, and teacher assistants.
 
 ### Lecture Sections
 
 This syllabus covers the following lecture sections:
 
-| CS 212-01 (CRN 41058)   | CS 212-02 (CRN 41059)   |
-|:------------------------|:------------------------|
-| 🗓️ ~~Tuesdays~~, Thursdays | 🗓️ ~~Tuesdays~~, Thursdays |
-| 🕧 12:45p to 2:30p PT | 🕟 4:35p to 6:20p PT  |
-| :computer: [Zoom: ??????](Zoom-Links/) | :computer: [Zoom: ??????](Zoom-Links/) |
+| 📓 | CS 212-01 (CRN 41058)   | CS 212-02 (CRN 41059)   |
+|:--:|:------------------------|:------------------------|
+| 🗓️ | ~~Tuesdays~~, Thursdays | ~~Tuesdays~~, Thursdays |
+| 🕧 | 12:45p to 2:30p PT | 4:35p to 6:20p PT  |
+| 💻 | Zoom: [??????](Zoom-Links/) | Zoom: [??????](Zoom-Links/) |
 
 Generally, Tuesday lectures will be replaced by asynchronous content and Thursday lectures will be held synchronously via [[Zoom|Zoom Links]]. See the course schedule for details.
 
@@ -30,11 +30,11 @@ Generally, Tuesday lectures will be replaced by asynchronous content and Thursda
 
 This syllabus covers the following lab sections:
 
-| CS 212L-01 (CRN 41086)   | CS 212L-02 (CRN 41087)   |
-|:-------------------------|:-------------------------|
-| 🗓️ Fridays | 🗓️ Fridays |
-| :clock330: 3:30p to 4:35p PT | :clock430: 4:45p to 5:50p PT  |
-| :computer: [Zoom: ??????](Zoom-Links/) | :computer: [Zoom: ??????](Zoom-Links/) |
+| 📓 | CS 212L-01 (CRN 41086)   | CS 212L-02 (CRN 41087)   |
+|:--:|:-------------------------|:-------------------------|
+| 🗓️ | Fridays | Fridays |
+| 🕞 | 3:30p to 4:35p PT | 4:45p to 5:50p PT  |
+| 💻 | Zoom: [??????](Zoom-Links/) | Zoom: [??????](Zoom-Links/) |
 
 After the first several weeks of the semester, lab times will convert to TA office hours and one-on-one code reviews with the instructor.
 
@@ -42,11 +42,26 @@ After the first several weeks of the semester, lab times will convert to TA offi
 
 ### Instructor
 
-Pending
+The instructor and instructor office hours for this course will be:
+
+| 👤 | [Sophie Engle](https://sjengle.cs.usfca.edu) |
+|:--:|:---------------------------------------------|
+| 🗓️ | Thursdays, 2:45p to 4:15p |
+| 🗓️ | Fridays, 11:00a to 12:30p |
+| 💻 | Zoom: [983 9788 5780](Zoom-Links/) |
+
+See the [Communication Policy](#communication-policy) for contact information.
 
 ### Teacher Assistants
 
-Pending
+The teacher assistant and teacher assistant office hours for this course will be (in alphabetical order):
+
+| 👤 | Jose Corella                       | Eve Matson                        | Lev Weinstein                     |
+|:--:|:-----------------------------------|:-----------------------------------|:-----------------------------------|
+| 🗓️ | Pending                            | Pending                            | Pending                            |
+| 💻 | Zoom: [??? ???? ????](Zoom-Links/) | Zoom: [??? ???? ????](Zoom-Links/) | Zoom: [??? ???? ????](Zoom-Links/) |
+
+See the [Communication Policy](#communication-policy) for contact information.
 
 ### Prerequisites
 
