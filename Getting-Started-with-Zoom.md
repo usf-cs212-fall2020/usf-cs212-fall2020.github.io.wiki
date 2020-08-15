@@ -50,9 +50,7 @@ If you see a message that looks like:
 
 ## Joining Meetings
 
-You should receive the Zoom meeting information via Canvas or your official USF email account. At a minimum, you need to know the Zoom meeting ID to connect. 
-
-On a desktop or laptop system, you will be able to click on a link to join a Zoom meeting. The link will look like:
+See the [[Zoom Links]] page for the Zoom meeting information for this course. At a minimum, you need to know the Zoom meeting ID to connect. On a desktop or laptop system, you will be able to click on a link to join a Zoom meeting. The link will look like:
 
 &nbsp;&nbsp;&nbsp;&nbsp;`https://usfca.zoom.us/j/meetingid`
 
