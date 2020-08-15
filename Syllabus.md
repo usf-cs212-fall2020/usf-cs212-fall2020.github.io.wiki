@@ -24,7 +24,7 @@ This syllabus covers the following lecture sections:
 
 Generally, Tuesday lectures will be replaced by asynchronous content and Thursday lectures will be held synchronously via [[Zoom|Zoom Links]]. See the course schedule for details.
 
-ℹ️ See the [Attendance Policy](#attendance-policy) for whether you can attend a section you are not enrolled.
+ℹ️ *See the [Attendance Policy](#attendance-policy) for whether you can attend a section you are not enrolled.*
 
 ### Lab Sections
 
@@ -38,7 +38,7 @@ This syllabus covers the following lab sections:
 
 After the first several weeks of the semester, lab times will convert to TA office hours and one-on-one code reviews with the instructor.
 
-ℹ️ See the [Attendance Policy](#attendance-policy) for whether you can attend a section you are not enrolled.
+ℹ️ *See the [Attendance Policy](#attendance-policy) for whether you can attend a section you are not enrolled.*
 
 ### Instructor
 
@@ -92,7 +92,7 @@ Below are important dates relevant to this class:
 |    | 12/03 | Fall 2020 classes end. |
 |    | 12/04 | Finals begin; start of final code reviews. |
 
-ℹ️ There will be an individually-scheduled final code review *instead* of a final exam during finals week. 
+ℹ️ *There will be an individually-scheduled final code review instead of a final exam during finals week.*
 
 See the [official academic calendar](https://myusf.usfca.edu/registration/academic-calendar) for other important dates.
 
