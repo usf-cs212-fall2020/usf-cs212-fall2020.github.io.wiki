@@ -40,7 +40,26 @@ This course utilizes resources and software that are freely available for enroll
 
 ### Important Dates
 
-Pending
+Below are important dates relevant to this class:
+
+| 🚩 | Date  | Description |
+|---:|:-----:|:------------|
+|    | 08/18 | Fall 2020 classes begin. |
+|    | 08/24 | Last day to add classes online. |
+|    | 09/04 | Census date; last day to drop without a "W" appearing on transcript. |
+| 🚩 | 09/29 | Exam 1; retake opportunity on Thursday. |
+| 🚩 | 10/29 | Project Cutoff 1; deadline to pass project 1 functionality, project 1 design, and project 2 functionality. |
+|    | 10/30 | Last day to withdraw from a class and receive a "W" on transcript. |
+| 🚩 | 11/17 | Exam 2; retake opportunity on Thursday. |
+|    | 11/23 | Beginning of a week-long Thanksgiving recess. |
+|    | 11/30 | Classes resume following Thanksgiving recess. |
+| 🚩 | 12/03 | Project Cutoff 2; deadline to pass project 2 design and project 3 functionality. |
+|    | 12/03 | Fall 2020 classes end. |
+|    | 12/04 | Finals begin; start of final code reviews. |
+
+ℹ️ There will be an individually-scheduled final code review *instead* of a final exam during finals week. 
+
+See the [official academic calendar](https://myusf.usfca.edu/registration/academic-calendar) for other important dates.
 
 ## Learning and Assessment
 
