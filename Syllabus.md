@@ -12,7 +12,55 @@ Pending
 
 Pending
 
+### Lecture Sections
+
+Pending
+
+### Lab Sections
+
+Pending
+
+### Instructor
+
+Pending
+
+### Teacher Assistants
+
+Pending
+
+### Prerequisites
+
+Pending
+
+### Required Materials
+
+Pending
+
+### Important Dates
+
+Pending
+
 ## Learning and Assessment
+
+Pending
+
+### Learning Outcomes
+
+Pending
+
+### Pass Requirements
+
+Pending
+
+### Grading Breakdown
+
+Pending
+
+#### Projects
+
+Pending
+
+### Grading Scale
 
 Pending
 
