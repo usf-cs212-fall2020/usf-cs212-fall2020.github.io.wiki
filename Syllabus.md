@@ -20,7 +20,7 @@ This syllabus covers the following lecture sections:
 |:------------------------|:------------------------|
 | 🗓️ ~~Tuesdays~~, Thursdays | 🗓️ ~~Tuesdays~~, Thursdays |
 | 🕧 12:45p to 2:30p PT | 🕟 4:35p to 6:20p PT  |
-| :computer: [Zoom: ??????](#) | :computer: [Zoom: ??????](#) |
+| :computer: [Zoom: ??????](Zoom-Links/) | :computer: [Zoom: ??????](Zoom-Links/) |
 
 Generally, Tuesday lectures will be replaced by asynchronous content and Thursday lectures will be held synchronously via [[Zoom|Zoom Links]]. See the course schedule for details.
 
@@ -34,7 +34,7 @@ This syllabus covers the following lab sections:
 |:-------------------------|:-------------------------|
 | 🗓️ Fridays | 🗓️ Fridays |
 | :clock330: 3:30p to 4:35p PT | :clock430: 4:45p to 5:50p PT  |
-| :computer: [Zoom: ??????](#) | :computer: [Zoom: ??????](#) |
+| :computer: [Zoom: ??????](Zoom-Links/) | :computer: [Zoom: ??????](Zoom-Links/) |
 
 After the first several weeks of the semester, lab times will convert to TA office hours and one-on-one code reviews with the instructor.
 
