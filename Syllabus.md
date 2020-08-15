@@ -14,11 +14,31 @@ Pending
 
 ### Lecture Sections
 
-Pending
+This syllabus covers the following lecture sections:
+
+| CS 212-01 (CRN 41058)   | CS 212-02 (CRN 41059)   |
+|:------------------------|:------------------------|
+| 🗓️ ~~Tuesdays~~, Thursdays | 🗓️ ~~Tuesdays~~, Thursdays |
+| 🕧 12:45p to 2:30p PT | 🕟 4:35p to 6:20p PT  |
+| :computer: [Zoom: ??????](#) | :computer: [Zoom: ??????](#) |
+
+Generally, Tuesday lectures will be replaced by asynchronous content and Thursday lectures will be held synchronously via [[Zoom|Zoom Links]]. See the course schedule for details.
+
+ℹ️ See the [Attendance Policy](#attendance-policy) for whether you can attend a section you are not enrolled.
 
 ### Lab Sections
 
-Pending
+This syllabus covers the following lab sections:
+
+| CS 212L-01 (CRN 41086)   | CS 212L-02 (CRN 41087)   |
+|:-------------------------|:-------------------------|
+| 🗓️ Fridays | 🗓️ Fridays |
+| :clock330: 3:30p to 4:35p PT | :clock430: 4:45p to 5:50p PT  |
+| :computer: [Zoom: ??????](#) | :computer: [Zoom: ??????](#) |
+
+After the first several weeks of the semester, lab times will convert to TA office hours and one-on-one code reviews with the instructor.
+
+ℹ️ See the [Attendance Policy](#attendance-policy) for whether you can attend a section you are not enrolled.
 
 ### Instructor
 
